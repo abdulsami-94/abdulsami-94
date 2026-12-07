@@ -18,8 +18,10 @@ Currently learning **TypeScript and Next.js** to move into full-stack developmen
 
 ## 📫 Connect
 
+- **Portfolio:** [Abdul Sami ](https://abdulsami94.vercel.app)
 - **LinkedIn:** [Abdul Sami Shaikh](https://www.linkedin.com/in/abdul-sami-shaikh-0b95792b6/)
 - **GitHub:** [abdulsami-94](https://github.com/abdulsami-94)
+  
 
 ---
 
