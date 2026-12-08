@@ -29,8 +29,6 @@ Currently learning **TypeScript and Next.js** to move into full-stack developmen
 
 <p align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=abdulsami-94&show_icons=true&theme=gotham&hide_border=true"/>
-
 <img width="48%" src="https://streak-stats.demolab.com?user=abdulsami-94&theme=gotham&hide_border=true"/>
 
 </p>
